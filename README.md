@@ -10,10 +10,10 @@ Cocopha は、佐藤陽花の個人開発におけるコーディング規約と
 
 ## 構成
 
-- `outline.md` — 概観・基本思想、および開発全般に関する規範
+- [outline.md](outline.md) — 概観・基本思想、および開発全般に関する規範
 - `langs/` — 言語別の個別具体的な規約
-  - `langs/dart.md` — Dart
-  - `langs/php.md` — PHP
+  - [langs/dart.md](langs/dart.md) — Dart
+  - [langs/php.md](langs/php.md) — PHP
 
 ## 規約の読み方
 
