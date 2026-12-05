@@ -15,6 +15,8 @@ Cocopha は、佐藤陽花の個人開発におけるコーディング規約と
 - 個別篇 (`langs/`) — 言語別の個別具体的な規約
   - [第1部 Dart](langs/dart.md) — Dart
   - [第2部 PHP](langs/php.md) — PHP
+- 依存物篇 (`deps_using/`) — 依存物の選択に関する資料
+  - [第1部 Dart パッケージ](deps_using/dart_pkgs.md) — Dart
 
 ## 凡例
 
