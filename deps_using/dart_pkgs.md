@@ -46,7 +46,7 @@ collection (3) を除いて分散しており、この分野では定番への�
 - common_extensions (2)
 - xlib_think_ext (2)
 
-### [FLD03] Flutter (11パッケージ)
+### [FLD03] Flutter (12パッケージ)
 
 flutter (9) と cupertino_icons (8) が定番の構成である。flutter_svg、flutter_colorpicker、flutter_launcher_icons、foundation、google_fonts、animations 等、フレームワーク内のパッケージが一式で使われる。
 
@@ -57,6 +57,7 @@ flutter (9) と cupertino_icons (8) が定番の構成である。flutter_svg、
 - flutter_svg (1)
 - google_fonts (1)
 - flutter_launcher_icons (1)
+- shared_preferences (1)
 
 ### [FLD04] Web (6パッケージ)
 
@@ -112,7 +113,7 @@ jaspr (5) を本体として、jaspr_router と jaspr_localizations、コンポ�
 - duration (1)
 - calc_wareki (1)
 
-### [FLD09] ファイル・IO (5パッケージ)
+### [FLD09] ファイル・IO (4パッケージ)
 
 path、file、glob 等の基本パッケージが各1で分散する。
 
@@ -120,7 +121,6 @@ path、file、glob 等の基本パッケージが各1で分散する。
 
 - path (1)
 - file (1)
-- shared_preferences (1)
 
 ### [FLD10] テキスト処理 (4パッケージ)
 
