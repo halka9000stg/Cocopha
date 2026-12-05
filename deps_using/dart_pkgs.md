@@ -106,13 +106,21 @@ jaspr (5) を本体として、jaspr_router と jaspr_localizations、コンポ�
 
 和暦系の専門パッケージ (calc_wareki、qreki_dart) を含み、汎用の定番は固定していない。
 
-- 主なパッケージ: なし (いずれも使用回数は1で、集中は見られない)
+主なパッケージ:
+
+- timezone (1)
+- duration (1)
+- calc_wareki (1)
 
 ### [FLD09] ファイル・IO (5パッケージ)
 
 path、file、glob 等の基本パッケージが各1で分散する。
 
-- 主なパッケージ: なし (いずれも使用回数は1で、集中は見られない)
+主なパッケージ:
+
+- path (1)
+- file (1)
+- shared_preferences (1)
 
 ### [FLD10] テキスト処理 (4パッケージ)
 
