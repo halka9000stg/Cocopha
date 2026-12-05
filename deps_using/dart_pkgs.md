@@ -54,6 +54,9 @@ flutter (9) と cupertino_icons (8) が定番の構成である。flutter_svg、
 
 - flutter (9)
 - cupertino_icons (8)
+- flutter_svg (1)
+- google_fonts (1)
+- flutter_launcher_icons (1)
 
 ### [FLD04] Web (6パッケージ)
 
@@ -96,6 +99,8 @@ jaspr (5) を本体として、jaspr_router と jaspr_localizations、コンポ�
 - jaspr (5)
 - jaspr_router (1)
 - jaspr_localizations (1)
+- awesome_jaspr_components (1)
+- shadcn_jaspr (1)
 
 ### [FLD08] 日時・暦 (5パッケージ)
 
