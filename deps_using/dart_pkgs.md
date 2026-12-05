@@ -19,7 +19,7 @@
 
 ## [FLD] 分野別の傾向
 
-各節では、パッケージ数が3以下の分野については全パッケージを、4以上の分野については使用回数2以上の、集中しているパッケージを挙げる。
+各節では、パッケージ数が3以下の分野については全パッケージを、4以上の分野については使用回数2以上の、集中しているパッケージを挙げる。フレームワーク系の分野については、フレームワーク自身のパッケージをまず全て挙げ、それ以外のパッケージについては使用回数2以上のものを挙げる。
 
 ### [FLD01] データ形式 (18パッケージ)
 
@@ -73,6 +73,9 @@ firebase_core、firebase_database、firebase_node (各2) と、cloud_firestore�
 
 - firebase_core (2)
 - firebase_database (2)
+- cloud_firestore (1)
+- firebase_auth (1)
+- firebase_auth_web (1)
 - firebase_node (2)
 
 ### [FLD06] 文字コード (6パッケージ)
@@ -91,6 +94,8 @@ jaspr (5) を本体として、jaspr_router と jaspr_localizations、コンポ�
 主なパッケージ:
 
 - jaspr (5)
+- jaspr_router (1)
+- jaspr_localizations (1)
 
 ### [FLD08] 日時・暦 (5パッケージ)
 
