@@ -121,6 +121,7 @@ path、file、glob 等の基本パッケージが各1で分散する。
 
 - path (1)
 - file (1)
+- common_files (1)
 
 ### [FLD10] テキスト処理 (4パッケージ)
 
